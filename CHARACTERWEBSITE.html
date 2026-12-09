@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071316">
+<title>The Hidden Realm | Character Archive</title>
+<link rel="stylesheet" href="Charatersheet.css">
+</head>
+<body>
+<div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+<header class="topbar">
+  <a class="logo" href="#home">THE HIDDEN REALM</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#character-stage">Characters</a>
+    <a href="#join">Join the realm</a>
+  </nav>
+  <span class="archive">✦ ARCHIVE 01</span>
+</header>
+<main>
+    <section class="intro" id="home">
+        <p class="eyebrow">A FIELD GUIDE TO THE UNKNOWN</p>
+        <h1>Beyond the <em>ordinary.</em></h1>
+        <p>Discover a world beyond our understanding.</p>
+    </section>
+    <section class="opening" id="home">
+        <h1>Children of the <em>Void</em></h1>
+
+        <p>
+            Before the beginning, there was the Void...
+        </p>
+
+        Born from the amalgamation of the human race, the Void became something far beyond humanity's understanding. From this monstrous existence came two children, beings of immense and catastrophic nature.
+
+        Neither ordinary creatures nor remnants of humanity, they carry within them the legacy of their creator. Their existence raises questions about the nature of creation, destruction, and what remains when humanity becomes something else entirely.
+
+        Welcome to The Hidden Realm. Discover the two children of the Void, their identities, and the stories behind their existence.
+
+    </section>
+    <section class="character-stage" id="character-stage">
+        <div class="character-info">
+            <p class="eyebrow" id="character-role">REALM DOSSIER / 001</p>
+            <h2 id="name">O'clock</h2><div class="rule"></div>
+            <div class="stat"><span>POWER</span><strong id="power">6.5M</strong></div>
+            <div class="stat"><span>PERSONALITY</span><p id="personality">A serious,stern and orderly character</p></div>
+            <div class="rule"></div>
+            <div class="story"><span>DESCRIPTION</span><p id="description">Time Walker</p></div>
+            <div class="story"><span>STORY</span><p id="story">O'clock was nothing but intangible until a certain race messed with forces that they should not have and this changed the universe drastically giving life to which it did not .</p></div>
+        </div>
+        <div class="character-art">
+            <div class="aura"></div>
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+            <img id="main-character-image" src="image/bell.png" alt="O'clock character artwork">
+            <span class="art-caption"><b id="entity-number"></b></span>
+
+            <aside class="character-selector" aria-label="Choose a character">
+                <p class="eyebrow">SELECT ENTITY</p>
+                <button class="selector-button active" type="button" data-character="oclock" aria-label="Select O'clock" aria-pressed="true"><img src="image/bell.png" alt=""><span>01</span></button>
+                <button class="selector-button" type="button" data-character="iris" aria-label="Select Iris" aria-pressed="false"><img src="image/black.png" alt=""><span>02</span></button>
+                <i class="selector-line"></i><small>CHOOSE<br>YOUR STORY</small>
+            </aside>
+        </div>
+    </section>
+    <section class="join-section" id="join">
+        <div><p class="eyebrow">BECOME PART OF THE ARCHIVE</p><h2>Enter the <em>Hidden Realm.</em></h2></div>
+        <form id="visitorForm">
+            <label for="visitorName">Your Name</label><input type="text" id="visitorName" placeholder="Enter your name" required>
+            <label for="visitorAge">Your Age</label><input type="number" id="visitorAge" placeholder="Enter your age" min="1" required>
+            <label for="favouriteCharacter">Favourite Character</label>
+            <select id="favouriteCharacter"><option value="O'clock">O'clock</option><option value="Iris">Iris</option></select>
+            <label class="check"><input type="checkbox" id="wantsUpdates"> I want updates about the characters.</label>
+            <button class="submit" type="submit">Join the realm <b>↗</b></button>
+            <p id="form-response" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+<footer><span>© 2026 The Hidden Realm</span><span>MAGIC · MEMORY · MECHANISM</span></footer>
+<script src="characterjava.js"></script>
+</body></html>
